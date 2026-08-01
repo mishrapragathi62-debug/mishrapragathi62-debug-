@@ -107,8 +107,8 @@ Built an active-recall memory card agent for the `iloveAgents` repository
 ### Achievements
 - ✅ 2 merged PRs under GSSoC 2026
 - ✅ Structured 7-phase Java backend learning roadmap (Core Java → Spring Boot → DB → Microservices → CI/CD)
-- ✅ Actively solving Java problems via Striver's SDE Sheet
-- ✅ Preparing for Infosys SP/DSE recruitment 2026-27
+
+
 ---
  
 ### GitHub Stats
@@ -124,7 +124,6 @@ Built an active-recall memory card agent for the `iloveAgents` repository
  
 ### 🎯 2026 Goals
 - Master Java backend development end-to-end
-- Crack Infosys Specialist Programmer / DSE interviews
 - Contribute to more open-source projects
 - Build and ship a full Spring Boot backend project
 ---
